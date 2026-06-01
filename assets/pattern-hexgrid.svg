@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="104" viewBox="0 0 120 104">
+  <defs>
+    <pattern id="hexgrid" x="0" y="0" width="60" height="52" patternUnits="userSpaceOnUse">
+      <path d="M30 1 L58 17 L58 35 L30 51 L2 35 L2 17 Z M30 51 L58 67 M30 51 L2 67" fill="none" stroke="currentColor" stroke-width="1"></path>
+    </pattern>
+  </defs>
+  <rect width="120" height="104" fill="url(#hexgrid)"></rect>
+</svg>
